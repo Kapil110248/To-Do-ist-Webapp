@@ -5,7 +5,7 @@ require('dotenv').config(); // Ensure you are loading the environment variables
 const connectDB = async () => {
   try {
     // Use the MONGO_URI from the .env file
-    await mongoose.connect(`mongodb+srv://kapil:09876@cluster0.zte6he4.mongodb.net/todoist?retryWrites=true&w=majority&appName=Cluster0`);
+    await mongoose.connect(`
     console.log('✅ MongoDB Connected');
   } catch (err) {
     console.error('MongoDB connection failed:', err);
